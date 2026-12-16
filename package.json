@@ -7,11 +7,11 @@
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/somelibs/enigmax.git"
+    "url": "https://github.com/wnbx-net/enigmax.git"
   },
-  "homepage": "https://github.com/somelibs/enigmax#readme",
+  "homepage": "https://github.com/wnbx-net/enigmax#readme",
   "bugs": {
-    "url": "https://github.com/somelibs/enigmax/issues"
+    "url": "https://github.com/wnbx-net/enigmax/issues"
   },
   "jest": {
     "transformIgnorePatterns": [
