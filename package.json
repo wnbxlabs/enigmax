@@ -4,13 +4,13 @@
   "description": "Enigmax Cryptographic Library",
   "author": "Paul Reboh",
   "license": "MIT",
-  "homepage": "https://github.com/wandernb/enigmax#readme",
+  "homepage": "https://github.com/wnbx-net/enigmax#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/wandernb/enigmax.git"
+    "url": "https://github.com/wnbx-net/enigmax.git"
   },
   "bugs": {
-    "url": "https://github.com/wandernb/enigmax/issues"
+    "url": "https://github.com/wnbx-net/enigmax/issues"
   },
   "files": [
     "dist/cjs/**",
